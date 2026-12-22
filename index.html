@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chris · Construis ton bot de trading avec l’IA</title>
+<meta name="description" content="Je t’apprends à construire ton bot de trading avec l’IA, sans coder. La formation est offerte, tu paies juste le logiciel IA partenaire.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0F14">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Je t’apprends à construire ton bot de trading">
+<meta property="og:description" content="Avec l’IA, sans coder. La formation est offerte, tu paies juste le logiciel IA partenaire.">
+<meta property="og:image" content="img/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="chris.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="page">
+
+<!-- HÉROS : profil, pastille, grand titre, vidéo, bouton (construction de la page Sirius) -->
+<header class="w hero hero-s" id="haut">
+  <div class="profil rv"><span class="signe" id="signe"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9.5 13h0M14.5 13h0M2.5 13v2M21.5 13v2"/></svg></span><div><b data-nom>Chris</b><span>Bots de trading · avec l’IA, sans coder</span></div></div>
+  <div class="rv"><p class="badge-s"><span>Offert</span>Formation 7 jours</p></div>
+  <h1 class="rv">Je t’apprends <br class="tel">à construire <br class="ordi">ton <br class="tel"><span class="pa">bot de trading.</span> <br>Gratuitement.</h1>
+  <p class="sous rv">Un bot qui surveille les marchés de prédiction et applique ta stratégie, sans que tu aies à coder. Et les meilleurs rejoignent mon équipe.</p>
+
+  <div class="vsl-zone rv">
+    <div class="vsl" id="vsl"><div class="vsl-in" id="vslIn">
+      <button type="button" class="lire" id="vslLire" aria-label="Lire la vidéo de présentation"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+      <span class="vsl-attente" id="vslAttente">[À FOURNIR : vidéo de vente]</span>
+    </div></div>
+  </div>
+
+  <div class="cta-s rv" id="actionHaut"><a class="btn" href="#formulaire"><span>Je veux construire mon bot</span><span class="fl"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+  <p class="rassure rv"><i></i>Remplis tes infos, on t’appelle dans les 10&nbsp;minutes.</p>
+  <p class="mention rv">Formation offerte · tu paies juste le logiciel IA partenaire</p>
+
+  <ul class="coches rv">
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Sans écrire de code</li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Une étape par jour</li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Testé sans argent réel d’abord</li>
+  </ul>
+</header>
+
+<!-- DÉFILÉ -->
+<div class="defile" aria-hidden="true"><div class="defile-piste" id="defile">
+  <span>Il surveille</span><span>Il applique ta stratégie</span><span>Il te rend des comptes</span><span>Sans coder</span><span>Avec l’IA</span><span>Test en simulation</span><span>Garde-fous</span><span>Journal de décisions</span>
+</div></div>
+
+<!-- LE CONSTAT -->
+<section id="constat">
+<div class="w deux">
+  <div>
+    <div class="sur rv">Le constat</div>
+    <h2 class="d rv">La plupart des gens décident au feeling. <span class="i">Un bot, lui, suit des règles.</span></h2>
+    <p class="chapo rv">Sur les marchés de prédiction, on mise sur des événements&nbsp;: une élection, un match, une décision. Et la plupart des gens décident sous le coup de l’émotion.</p>
+  </div>
+  <div class="profils">
+    <div class="non rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ils entrent trop tard</div>
+    <div class="non rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Ils sortent trop tôt</div>
+    <div class="non rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 10l7-7 7 7"/></svg>Ils misent trop gros</div>
+    <div class="oui rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Un bot ne te garantit pas de gagner. Mais il applique tes règles, à chaque fois, sans paniquer. Et il te montre noir sur blanc ce qui marche et ce qui ne marche pas.</div>
+  </div>
+</div>
+</section>
+
+<!-- CE QUE FAIT TON BOT : trois écrans -->
+<section id="bot">
+<div class="w">
+  <div class="centre">
+    <div class="sur rv">Ce que fait ton bot</div>
+    <h2 class="d rv">Ton bot fait <span class="i">trois choses.</span></h2>
+  </div>
+  <div class="apps">
+    <div class="app rv"><span class="num">01</span><h3 class="d">Il surveille</h3>
+      <p class="app-p">Il suit les marchés qui t’intéressent, leurs prix et leurs mouvements, en continu.</p>
+      <div class="ecran"><div class="ecran-h"><span>Surveillance</span><span>•••</span></div>
+        <ul><li><div>Tes marchés<small>Ceux que tu as choisis</small></div><span class="coche"></span></li><li><div>Leurs prix<small>Suivis en continu</small></div><span class="coche"></span></li><li><div>Leurs mouvements<small>Repérés quand ils bougent</small></div><span class="coche"></span></li></ul>
+        <div class="pret">En veille</div></div></div>
+    <div class="app rv"><span class="num">02</span><h3 class="d">Il applique ta stratégie</h3>
+      <p class="app-p">Tu fixes les règles&nbsp;: quand entrer, quand sortir, combien miser au maximum. Il les respecte.</p>
+      <div class="ecran"><div class="ecran-h"><span>Tes règles</span><span>•••</span></div>
+        <ul><li><div>Quand entrer<small>Ta condition d’entrée</small></div><span class="coche"></span></li><li><div>Quand sortir<small>Ta condition de sortie</small></div><span class="coche"></span></li><li><div>Mise maximum<small>Fixée par toi</small></div><span class="coche"></span></li></ul>
+        <div class="pret">Règles appliquées</div></div></div>
+    <div class="app rv"><span class="num">03</span><h3 class="d">Il te rend des comptes</h3>
+      <p class="app-p">Chaque décision est notée dans un journal. Tu vois ce qu’il a fait, et pourquoi.</p>
+      <div class="ecran"><div class="ecran-h"><span>Journal</span><span>•••</span></div>
+        <ul><li><div>Ce qu’il a fait<small>Chaque décision notée</small></div><span class="coche"></span></li><li><div>Pourquoi<small>La règle qui l’a décidé</small></div><span class="coche"></span></li><li><div>Tes garde-fous<small>Vérifiés à chaque décision</small></div><span class="coche"></span></li></ul>
+        <div class="pret">Journal à jour</div></div></div>
+  </div>
+  <div class="centre rv" style="margin-top:48px"><a class="btn" href="#formulaire">Je veux construire mon bot <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+</section>
+
+<!-- LE PROGRAMME -->
+<section id="programme">
+<div class="w">
+  <div class="centre">
+    <div class="sur rv">Le programme</div>
+    <h2 class="d rv">Sept jours. <span class="i">Une étape par jour.</span></h2>
+    <p class="todo rv">[À VALIDER avec Chris : le nombre de jours et leur contenu]</p>
+  </div>
+  <div class="cartes jours">
+    <article class="carte rv"><span class="num">Jour 1</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/><path d="M8 7h8M8 11h6"/></svg></div>
+      <h3 class="d">Comprendre les marchés de prédiction</h3><p>Comment ça marche, ce qu’est une cote, et où sont les pièges.</p></article>
+    <article class="carte rv"><span class="num">Jour 2</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+      <h3 class="d">Ta stratégie en règles simples</h3><p>Tu écris noir sur blanc quand ton bot entre, quand il sort, et combien il mise au maximum.</p></article>
+    <article class="carte rv"><span class="num">Jour 3</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9.5 13h0M14.5 13h0"/></svg></div>
+      <h3 class="d">Construire ton bot avec l’IA</h3><p>Tu le crées avec le logiciel IA partenaire, sans écrire de code.</p></article>
+    <article class="carte rv"><span class="num">Jour 4</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7H6a4 4 0 0 0 0 8h3M15 7h3a4 4 0 0 1 0 8h-3M8 11h8"/></svg></div>
+      <h3 class="d">Le brancher sur les données</h3><p>Ton bot lit les marchés en temps réel.</p></article>
+    <article class="carte rv"><span class="num">Jour 5</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg></div>
+      <h3 class="d">Le tester sans argent réel</h3><p>Tu le fais tourner en simulation, pour voir ce que donnent tes règles.</p></article>
+    <article class="carte rv"><span class="num">Jour 6</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3 class="d">Les limites et le risque</h3><p>Tu fixes ses garde-fous&nbsp;: montant maximum, pertes maximum, arrêt automatique.</p></article>
+    <article class="carte rv"><span class="num">Jour 7</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div>
+      <h3 class="d">Le suivre et l’améliorer</h3><p>Tu lis son journal, tu ajustes tes règles, et tu décides de la suite.</p></article>
+    <article class="carte bonus rv"><span class="num">Ensuite</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.9.8 3 2.9 3 5.6"/></svg></div>
+      <h3 class="d">Ta candidature</h3><p>À la fin du programme, tu peux candidater pour rejoindre l’équipe.</p></article>
+  </div>
+  <div class="centre rv" style="margin-top:48px"><a class="btn" href="#formulaire">Je veux construire mon bot <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+</section>
+
+<!-- REJOINDRE L'ÉQUIPE -->
+<section id="equipe">
+<div class="w">
+  <div class="piege rv">
+    <div>
+      <div class="sur">Rejoindre l’équipe</div>
+      <h2 class="d">Les meilleurs rejoignent <span class="i">mon équipe.</span></h2>
+      <p class="chapo">À la fin du programme, tu peux candidater pour rejoindre mon équipe. Je ne prends que ceux qui vont jusqu’au bout, et dont le bot tient la route. Les places sont limitées.</p>
+      <p class="todo" style="margin-bottom:28px">[À FOURNIR : ce que fait l’équipe, combien de places, et comment ça se passe pour ceux qui sont pris]</p>
+      <a class="btn" href="#formulaire">Je veux construire mon bot <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="circuit">
+      <div><b>1</b><span>Tu vas au bout des 7 jours<small>Et ton bot tient la route</small></span></div>
+      <div><b>2</b><span>Tu candidates depuis ton espace membre<small>À la fin du programme</small></span></div>
+      <div><b>3</b><span><span data-nom>Chris</span> choisit les meilleurs profils<small>C’est une candidature&nbsp;: les places sont limitées</small></span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CE QUE TU REÇOIS -->
+<section id="offre">
+<div class="w">
+  <div class="sur rv">Ce que tu reçois</div>
+  <h2 class="d rv">Tout ce qu’il faut pour <span class="i">construire ton bot.</span></h2>
+  <div class="offre rv">
+    <div class="offre-g">
+      <ul class="inclus">
+        <li><div>L’espace membre<small>Chaque jour, une vidéo et une étape à faire</small></div><em class="badge">Inclus</em></li>
+        <li><div>Les prompts et les modèles<small>Tu copies, tu colles, tu adaptes à ta stratégie</small></div><em class="badge">Inclus</em></li>
+        <li><div>La communauté<small>Pour avancer avec les autres et poser tes questions</small></div><em class="badge valider">À valider</em></li>
+        <li><div>Ton appel avec l’équipe<small>Pour répondre à tes questions et ouvrir ton accès</small></div><em class="badge">Inclus</em></li>
+        <li><div>Le logiciel IA partenaire<small>C’est avec lui que tu construis ton bot, sans coder</small></div><em class="badge payant">Payant</em></li>
+      </ul>
+    </div>
+    <div class="offre-d">
+      <div class="prix"><small>La formation</small><b class="mot">Offerte.</b><p>Tu paies juste le logiciel IA partenaire. On t’explique tout au téléphone.</p></div>
+      <a class="btn" href="#formulaire">Je veux construire mon bot <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="mention">Réservée aux 18 ans et plus</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- QUI EST CHRIS -->
+<section id="chris">
+<div class="w deux">
+  <figure class="portrait rv" id="photo"><div class="vide"><span class="todo">[À FOURNIR : une vraie photo de Chris, verticale]</span></div></figure>
+  <div>
+    <div class="sur rv">Qui suis-je</div>
+    <h2 class="d rv">Qui est <span class="i" data-nom>Chris</span></h2>
+    <p class="chapo rv"><span class="todo">[À FOURNIR : son parcours en 3 phrases, validé par lui. Aucun gain, aucun montant, aucune capture de résultats.]</span></p>
+    <div class="rv" style="margin-top:32px"><a class="btn" href="#formulaire">Je veux construire mon bot <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</div>
+</section>
+
+<!-- POUR QUI -->
+<section id="pour-qui">
+<div class="w deux">
+  <div>
+    <div class="sur rv">Pour qui&nbsp;?</div>
+    <h2 class="d rv">Pour ceux qui veulent <span class="i">de la méthode,</span> pas un coup de chance.</h2>
+  </div>
+  <div class="profils">
+    <div class="rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>Tu veux comprendre ce que tu fais, pas suivre des signaux au hasard.</div>
+    <div class="rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Tu ne sais pas coder, mais tu es prêt à apprendre.</div>
+    <div class="rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Tu as 7&nbsp;jours pour t’y mettre sérieusement.</div>
+    <div class="non rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Ce n’est pas pour toi si tu cherches de l’argent facile.</div>
+    <div class="non rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Ni si tu veux miser de l’argent dont tu as besoin.</div>
+    <div class="non rv"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Ni si tu veux un bot qui gagne à ta place sans rien comprendre.</div>
+  </div>
+</div>
+</section>
+
+<!-- COMMENT ÇA SE PASSE + FORMULAIRE -->
+<section id="inscription">
+<div class="w">
+  <div class="centre"><div class="sur rv">Comment ça se passe</div>
+  <h2 class="d rv">Trois étapes, et tu commences <span class="i">aujourd’hui.</span></h2></div>
+  <div class="etapes">
+    <div class="etape rv"><span class="num">01</span><h3>Le formulaire</h3><p>Tu remplis le formulaire.</p></div>
+    <div class="etape rv"><span class="num">02</span><h3>L’appel</h3><p>Quelqu’un de l’équipe t’appelle dans les 10&nbsp;minutes.</p></div>
+    <div class="etape rv"><span class="num">03</span><h3>Le jour 1</h3><p>Tu reçois ton accès et tu attaques le jour&nbsp;1.</p></div>
+  </div>
+
+  <div class="form-carte rv" id="formulaire">
+    <span class="marque-c"><i></i><span data-nom>Chris</span></span>
+    <p class="f-sur">Formation offerte</p>
+    <h3 class="f-titre d">Je veux construire <span class="i">mon bot.</span></h3>
+    <p class="f-texte">Remplis tes infos&nbsp;: on t’appelle dans les 10&nbsp;minutes.</p>
+    <form class="formulaire" id="form" novalidate>
+      <div class="grille-2">
+        <div class="champ"><label for="firstName">Prénom</label><input type="text" id="firstName" name="firstName" placeholder="Ton prénom" autocomplete="given-name" maxlength="80" required><div class="erreur">Indique ton prénom</div></div>
+        <div class="champ"><label for="lastName">Nom</label><input type="text" id="lastName" name="lastName" placeholder="Ton nom" autocomplete="family-name" maxlength="80" required><div class="erreur">Indique ton nom</div></div>
+      </div>
+      <div class="champ"><label for="phone">Téléphone</label>
+        <div class="tel"><select id="country" aria-label="Indicatif du pays"></select><input type="tel" id="phone" name="phone" placeholder="6 12 34 56 78" autocomplete="tel-national" inputmode="tel" maxlength="20" required></div>
+        <div class="aide" id="telApercu" aria-live="polite"></div><div class="erreur">Indique un numéro valide</div></div>
+      <div class="champ"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="ton@email.com" autocomplete="email" inputmode="email" maxlength="160" required><div class="erreur">Indique une adresse e-mail valide</div></div>
+      <div class="champ" id="champNiveau"><fieldset class="niveaux"><legend>Ton niveau en trading</legend>
+        <div class="niveaux-liste">
+          <label class="niveau"><input type="radio" name="niveau" value="Jamais tradé"><span>Jamais tradé</span></label>
+          <label class="niveau"><input type="radio" name="niveau" value="Débutant"><span>Débutant</span></label>
+          <label class="niveau"><input type="radio" name="niveau" value="J'ai déjà tradé"><span>J’ai déjà tradé</span></label>
+          <label class="niveau"><input type="radio" name="niveau" value="J'ai déjà un bot"><span>J’ai déjà un bot</span></label>
+        </div></fieldset><div class="erreur">Choisis ton niveau</div></div>
+      <div class="champ"><label for="pays">Ton pays</label><select id="pays" name="pays" required><option value="" disabled selected>Choisis ton pays</option></select><div class="erreur">Choisis ton pays</div></div>
+      <div class="champ"><label class="case"><input type="checkbox" id="consentAppel"><span>J’accepte d’être appelé par l’équipe de <span data-nom>Chris</span>. Les appels peuvent être enregistrés. <a href="legal.html#confidentialite" data-lien="confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a></span></label><div class="erreur">Coche la case pour qu’on puisse t’appeler</div></div>
+      <div class="champ"><label class="case"><input type="checkbox" id="majeur"><span>J’ai 18&nbsp;ans ou plus.</span></label><div class="erreur">La formation est réservée aux 18 ans et plus</div></div>
+      <button type="submit" class="envoyer" id="envoyer"><span>Je veux construire mon bot</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="f-erreur" id="erreur" role="alert" hidden></p>
+      <p class="f-risque">Le trading comporte un risque de perte en capital. Aucun résultat n’est garanti.</p>
+      <input type="hidden" id="h_ref"><input type="hidden" id="h_utm_source"><input type="hidden" id="h_utm_medium">
+      <input type="hidden" id="h_utm_campaign"><input type="hidden" id="h_utm_content"><input type="hidden" id="h_utm_term">
+      <div class="leurre" aria-hidden="true"><label for="company">Société</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
+    </form>
+  </div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+<div class="w deux">
+  <div class="gauche">
+    <div class="sur rv">Questions</div>
+    <h2 class="d rv">Tes questions, <span class="i">nos réponses.</span></h2>
+    <p class="chapo rv">Le reste, on en parle pendant ton appel.</p>
+    <div class="rv" style="margin-top:32px"><a class="btn" href="#formulaire">Je veux construire mon bot <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+  <div class="faq">
+    <details class="rv"><summary>Je ne sais pas coder, c’est un problème&nbsp;?</summary><p>Non. Tu construis ton bot avec l’IA, en suivant les étapes.</p></details>
+    <details class="rv"><summary>C’est vraiment gratuit&nbsp;?</summary><p>La formation est offerte. Tu paies juste le logiciel IA partenaire, et on te donne le détail au téléphone.</p></details>
+    <details class="rv"><summary>Je vais gagner de l’argent&nbsp;?</summary><p>Personne ne peut te le promettre. Tu peux perdre l’argent que tu mises. Ce qu’on t’apprend, c’est à construire un bot qui suit des règles et des limites.</p></details>
+    <details class="rv"><summary>C’est autorisé dans mon pays&nbsp;?</summary><p>Les marchés de prédiction ne sont pas autorisés partout, en France notamment. Vérifie les règles de ton pays avant d’y mettre le moindre euro.</p></details>
+    <details class="rv"><summary>Comment je rejoins l’équipe&nbsp;?</summary><p>À la fin du programme, tu candidates depuis ton espace membre. <span data-nom>Chris</span> choisit les meilleurs profils.</p></details>
+    <details class="rv"><summary>Qui va m’appeler&nbsp;?</summary><p>Un membre de l’équipe de <span data-nom>Chris</span>, dans les 10&nbsp;minutes. Il répond à tes questions et t’ouvre ton accès.</p></details>
+  </div>
+</div>
+</section>
+
+<!-- CARTE FINALE -->
+<section>
+<div class="w">
+  <div class="finale rv">
+    <div class="sur">7 jours</div>
+    <h2 class="d">Dans 7&nbsp;jours, ton <span class="i">bot peut tourner.</span></h2>
+    <p class="chapo">La formation est offerte&nbsp;: tu paies juste le logiciel IA partenaire. On t’appelle dans les 10&nbsp;minutes.</p>
+    <a class="btn" href="#formulaire">Je veux construire mon bot <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="mention">Le trading comporte un risque de perte en capital.</p>
+  </div>
+</div>
+</section>
+
+<div class="bas">
+<p class="avert">Le trading et les marchés de prédiction comportent un risque de perte en capital. Ne mise que ce que tu peux te permettre de perdre. Les marchés de prédiction ne sont pas autorisés dans tous les pays&nbsp;: vérifie les règles du tien. Rien sur ce site n’est un conseil en investissement. Aucun résultat n’est garanti.</p>
+<footer class="pied">
+  <b style="color:var(--encre);font-weight:600;letter-spacing:-.02em" data-nom>Chris</b>
+  <span>© 2026 <span data-nom>Chris</span></span>
+  <nav><a href="legal.html#mentions" data-lien="mentions">Mentions légales</a><a href="legal.html#cgv" data-lien="cgv">CGV</a><a href="legal.html#confidentialite" data-lien="confidentialite">Confidentialité</a></nav>
+</footer>
+</div>
+</div>
+
+<!-- BARRE FIXE (téléphone) : visible après le bouton du haut, cachée sur le formulaire -->
+<div class="barre" id="barre">
+  <div><small>Formation offerte</small><strong>Ton bot en 7 jours</strong></div>
+  <a class="btn" href="#formulaire" tabindex="-1">Je veux mon bot</a>
+</div>
+
+<script src="reglages.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

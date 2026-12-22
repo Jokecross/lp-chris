@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chris · Construis ton bot de trading avec l’IA</title>
+<meta name="description" content="Je t’apprends à construire ton bot de trading avec l’IA, sans coder. La formation est offerte, tu paies juste le logiciel IA partenaire.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0F14">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Je t’apprends à construire ton bot de trading">
+<meta property="og:description" content="Avec l’IA, sans coder. La formation est offerte, tu paies juste le logiciel IA partenaire.">
+<meta property="og:image" content="img/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="chris.css">
+</head>
+<body>
+
+<!-- Barre du haut, toujours visible. Pas de menu. -->
+<header class="barre">
+  <div class="barre__in">
+    <a class="marque" href="#haut" aria-label="Retour en haut"><span class="marque__puce" aria-hidden="true"></span><span data-nom>Chris</span></a>
+    <a class="bouton-mini" href="#formulaire">Je veux construire mon bot</a>
+  </div>
+</header>
+
+<main id="haut">
+
+  <!-- ===================== 1. Ouverture ===================== -->
+  <section class="ouverture" aria-labelledby="t1">
+    <div class="ouverture__in">
+      <span class="badge"><span class="badge__point" aria-hidden="true"></span>Formation offerte</span>
+      <h1 id="t1">Je t’apprends à construire ton <span class="surligne">bot</span> de trading. Gratuitement.</h1>
+      <p class="sous-titre">Un bot qui surveille les marchés de prédiction et applique ta stratégie, sans que tu aies à coder. Et les meilleurs rejoignent mon équipe.</p>
+
+      <div class="video">
+        <span class="video__repere video__repere--hg" aria-hidden="true"></span>
+        <span class="video__repere video__repere--hd" aria-hidden="true"></span>
+        <span class="video__repere video__repere--bg" aria-hidden="true"></span>
+        <span class="video__repere video__repere--bd" aria-hidden="true"></span>
+        <div class="video__cadre" id="video">
+          <button class="video__lancer" id="videoLancer" type="button" aria-label="Lancer la vidéo">
+            <span class="video__lecture" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l12-7.2a1 1 0 0 0 0-1.72l-12-7.2A1 1 0 0 0 7 4.8Z"/></svg>
+            </span>
+            <span class="video__barre" aria-hidden="true">
+              <span>Regarde avant de t’inscrire</span>
+              <span class="todo" id="videoManque">[À FOURNIR : vidéo de vente]</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="ouverture__action" id="actionOuverture">
+        <a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+        <p class="ouverture__mention">La formation est offerte&nbsp;: tu paies juste le logiciel IA partenaire. On t’appelle dans les 10&nbsp;minutes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 2. Le constat ===================== -->
+  <section class="section" aria-labelledby="t2">
+    <div class="wrap constat">
+      <div>
+        <p class="etiquette"><b>02</b> Le constat</p>
+        <h2 id="t2">La plupart des gens décident au feeling. Un bot, lui, suit des <span class="surligne">règles</span>.</h2>
+      </div>
+      <div class="texte">
+        <p>Sur les marchés de prédiction, on mise sur des événements&nbsp;: une élection, un match, une décision. Et la plupart des gens décident sous le coup de l’émotion&nbsp;: ils entrent trop tard, sortent trop tôt, misent trop gros.</p>
+        <div class="note"><p>Un bot ne te garantit pas de gagner. Mais il applique tes règles, à chaque fois, sans paniquer. Et il te montre noir sur blanc ce qui marche et ce qui ne marche pas.</p></div>
+      </div>
+    </div>
+    <div class="action"><a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+  </section>
+
+  <!-- ===================== 3. Ce que fait ton bot ===================== -->
+  <section class="section" aria-labelledby="t3">
+    <div class="wrap">
+      <p class="etiquette"><b>03</b> Ce que fait ton bot</p>
+      <h2 id="t3">Ton bot fait <span class="surligne">trois</span> choses.</h2>
+      <ol class="trois">
+        <li class="carte carte--vivante">
+          <span class="num">01</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg>
+          <h3>Il surveille</h3>
+          <p>Il suit les marchés qui t’intéressent, leurs prix et leurs mouvements, en continu.</p>
+        </li>
+        <li class="carte carte--vivante">
+          <span class="num">02</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          <h3>Il applique ta stratégie</h3>
+          <p>Tu fixes les règles&nbsp;: quand entrer, quand sortir, combien miser au maximum. Il les respecte.</p>
+        </li>
+        <li class="carte carte--vivante">
+          <span class="num">03</span>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          <h3>Il te rend des comptes</h3>
+          <p>Chaque décision est notée dans un journal. Tu vois ce qu’il a fait, et pourquoi.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="action"><a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+  </section>
+
+  <!-- ===================== 4. Le programme ===================== -->
+  <section class="section" aria-labelledby="t4">
+    <div class="wrap wrap--etroit">
+      <p class="etiquette"><b>04</b> Le programme</p>
+      <h2 id="t4"><span class="surligne">Sept</span> jours. Une étape par jour.</h2>
+      <p class="todo a-valider">[À VALIDER avec Chris : le nombre de jours et leur contenu]</p>
+      <ol class="programme">
+        <li><span class="jour">Jour 1</span><div><h3>Comprendre les marchés de prédiction</h3><p>Comment ça marche, ce qu’est une cote, et où sont les pièges.</p></div></li>
+        <li><span class="jour">Jour 2</span><div><h3>Ta stratégie en règles simples</h3><p>Tu écris noir sur blanc quand ton bot entre, quand il sort, et combien il mise au maximum.</p></div></li>
+        <li><span class="jour">Jour 3</span><div><h3>Construire ton bot avec l’IA</h3><p>Tu le crées avec le logiciel IA partenaire, sans écrire de code.</p></div></li>
+        <li><span class="jour">Jour 4</span><div><h3>Le brancher sur les données</h3><p>Ton bot lit les marchés en temps réel.</p></div></li>
+        <li><span class="jour">Jour 5</span><div><h3>Le tester sans argent réel</h3><p>Tu le fais tourner en simulation, pour voir ce que donnent tes règles.</p></div></li>
+        <li><span class="jour">Jour 6</span><div><h3>Les limites et le risque</h3><p>Tu fixes ses garde-fous&nbsp;: montant maximum, pertes maximum, arrêt automatique.</p></div></li>
+        <li><span class="jour">Jour 7</span><div><h3>Le suivre et l’améliorer</h3><p>Tu lis son journal, tu ajustes tes règles, et tu décides de la suite.</p></div></li>
+      </ol>
+    </div>
+    <div class="action"><a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+  </section>
+
+  <!-- ===================== 5. Rejoindre l'équipe ===================== -->
+  <section class="section" aria-labelledby="t5">
+    <div class="wrap">
+      <div class="carte equipe">
+        <div>
+          <div class="tags"><span class="tag">Candidature</span><span class="tag">Places limitées</span><span class="tag">Sélection par&nbsp;<span data-nom>Chris</span></span></div>
+          <h2 id="t5">Les meilleurs rejoignent mon <span class="surligne">équipe</span>.</h2>
+        </div>
+        <div>
+          <div class="texte">
+            <p>À la fin du programme, tu peux candidater pour rejoindre mon équipe. Je ne prends que ceux qui vont jusqu’au bout, et dont le bot tient la route. Les places sont limitées.</p>
+          </div>
+          <span class="todo">[À FOURNIR : ce que fait l’équipe, combien de places, et comment ça se passe pour ceux qui sont pris]</span>
+          <div class="action"><a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. Ce que tu reçois ===================== -->
+  <section class="section" aria-labelledby="t6">
+    <div class="wrap">
+      <p class="etiquette"><b>06</b> Ce que tu reçois</p>
+      <h2 id="t6">Tout ce qu’il faut pour construire ton <span class="surligne">bot</span>.</h2>
+      <div class="recois">
+        <ul class="lignes">
+          <li>
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M10.5 8.5v5l4-2.5z"/></svg></span>
+            <div><h3>L’espace membre</h3><p>Chaque jour, une vidéo et une étape à faire.</p></div>
+          </li>
+          <li>
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2.5v3.5M15 2.5v3.5M9 18v3.5M15 18v3.5M2.5 9h3.5M2.5 15h3.5M18 9h3.5M18 15h3.5"/></svg></span>
+            <div><h3>Le logiciel IA partenaire</h3><p>C’est avec lui que tu construis ton bot, sans coder.</p></div>
+          </li>
+          <li>
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></span>
+            <div><h3>Les prompts et les modèles</h3><p>Tu copies, tu colles, tu adaptes à ta stratégie.</p></div>
+          </li>
+          <li>
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.9.8 3 2.9 3 5.6"/></svg></span>
+            <div><h3>La communauté</h3><p>Pour avancer avec les autres et poser tes questions.</p><span class="todo">[À VALIDER]</span></div>
+          </li>
+        </ul>
+        <div class="carte prix">
+          <span class="badge"><span class="badge__point" aria-hidden="true"></span>Gratuit</span>
+          <h3>La formation&nbsp;? <span class="surligne">Offerte.</span></h3>
+          <p>Tu paies juste le logiciel IA partenaire. On t’explique tout au téléphone.</p>
+          <a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 7. Qui est Chris ===================== -->
+  <section class="section" aria-labelledby="t7">
+    <div class="wrap qui">
+      <div class="photo" id="photo"><span class="todo">[À FOURNIR : une vraie photo de Chris, verticale]</span></div>
+      <div>
+        <p class="etiquette"><b>07</b> Qui suis-je</p>
+        <h2 id="t7">Qui est <span class="surligne" data-nom>Chris</span></h2>
+        <div class="texte">
+          <p class="todo">[À FOURNIR : son parcours en 3 phrases, validé par lui. Aucun gain, aucun montant, aucune capture de résultats.]</p>
+        </div>
+        <div class="action" style="justify-content:flex-start"><a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. Pour qui ===================== -->
+  <section class="section" aria-labelledby="t8">
+    <div class="wrap">
+      <p class="etiquette"><b>08</b> Pour qui</p>
+      <h2 id="t8">Pour ceux qui veulent de la <span class="surligne">méthode</span>, pas un coup de chance.</h2>
+      <div class="colonnes">
+        <div class="carte colonne colonne--oui">
+          <h3>C’est pour toi si</h3>
+          <ul>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Tu veux comprendre ce que tu fais, pas suivre des signaux au hasard.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Tu ne sais pas coder, mais tu es prêt à apprendre.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Tu as 7&nbsp;jours pour t’y mettre sérieusement.</li>
+          </ul>
+        </div>
+        <div class="carte colonne colonne--non">
+          <h3>Ce n’est pas pour toi si</h3>
+          <ul>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg>Tu cherches de l’argent facile.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg>Tu veux miser de l’argent dont tu as besoin.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg>Tu veux un bot qui gagne à ta place sans rien comprendre.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="action"><a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+  </section>
+
+  <!-- ===================== 9. Comment ça se passe + formulaire ===================== -->
+  <section class="section" aria-labelledby="t9">
+    <div class="wrap">
+      <div class="centre">
+        <p class="etiquette"><b>09</b> Comment ça se passe</p>
+        <h2 id="t9">Trois étapes, et tu commences <span class="surligne">aujourd’hui</span>.</h2>
+      </div>
+      <ol class="etapes">
+        <li class="carte"><span class="n">1</span>Tu remplis le formulaire.</li>
+        <li class="carte"><span class="n">2</span>Quelqu’un de l’équipe t’appelle dans les 10&nbsp;minutes.</li>
+        <li class="carte"><span class="n">3</span>Tu reçois ton accès et tu attaques le jour&nbsp;1.</li>
+      </ol>
+
+      <div class="carte formulaire" id="formulaire">
+        <p class="formulaire__titre">Je veux construire mon bot</p>
+        <p class="formulaire__sous">Remplis tes infos&nbsp;: on t’appelle dans les 10&nbsp;minutes.</p>
+        <form id="form" novalidate>
+          <div class="grille">
+            <div class="grille grille--2">
+              <div class="champ">
+                <label for="firstName">Prénom</label>
+                <input class="saisie" type="text" id="firstName" name="firstName" autocomplete="given-name" maxlength="80" required>
+              </div>
+              <div class="champ">
+                <label for="lastName">Nom</label>
+                <input class="saisie" type="text" id="lastName" name="lastName" autocomplete="family-name" maxlength="80" required>
+              </div>
+            </div>
+            <div class="grille grille--2">
+              <div class="champ">
+                <label for="phone">Téléphone</label>
+                <div class="tel">
+                  <select class="saisie" id="country" aria-label="Indicatif du pays"></select>
+                  <input class="saisie" type="tel" id="phone" name="phone" autocomplete="tel-national" inputmode="tel" placeholder="6 12 34 56 78" maxlength="20" required>
+                </div>
+                <span class="tel__apercu" id="telApercu" aria-live="polite"></span>
+              </div>
+              <div class="champ">
+                <label for="email">Email</label>
+                <input class="saisie" type="email" id="email" name="email" autocomplete="email" inputmode="email" maxlength="160" placeholder="ton@email.com" required>
+              </div>
+            </div>
+            <fieldset class="niveaux" id="niveaux">
+              <legend>Ton niveau en trading</legend>
+              <label class="niveau"><input type="radio" name="niveau" value="Jamais tradé"><span>Jamais tradé</span></label>
+              <label class="niveau"><input type="radio" name="niveau" value="Débutant"><span>Débutant</span></label>
+              <label class="niveau"><input type="radio" name="niveau" value="J'ai déjà tradé"><span>J’ai déjà tradé</span></label>
+              <label class="niveau"><input type="radio" name="niveau" value="J'ai déjà un bot"><span>J’ai déjà un bot</span></label>
+            </fieldset>
+            <div class="champ">
+              <label for="pays">Ton pays</label>
+              <select class="saisie" id="pays" name="pays" required><option value="" disabled selected>Choisis ton pays</option></select>
+            </div>
+            <div class="coches">
+              <label class="coche" id="cocheAppel"><input type="checkbox" id="consentAppel"><span>J’accepte d’être appelé par l’équipe de <span data-nom>Chris</span>. Les appels peuvent être enregistrés. <a href="legal.html#confidentialite" data-lien="confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a></span></label>
+              <label class="coche" id="cocheMajeur"><input type="checkbox" id="majeur"><span>J’ai 18&nbsp;ans ou plus.</span></label>
+            </div>
+            <p class="erreur" id="erreur" role="alert" hidden></p>
+            <button class="bouton envoyer" type="submit" id="envoyer">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button>
+          </div>
+          <input type="hidden" id="h_ref"><input type="hidden" id="h_utm_source"><input type="hidden" id="h_utm_medium">
+          <input type="hidden" id="h_utm_campaign"><input type="hidden" id="h_utm_content"><input type="hidden" id="h_utm_term">
+          <div class="leurre" aria-hidden="true"><label for="company">Société</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
+        </form>
+        <p class="formulaire__risque">Le trading comporte un risque de perte en capital. Aucun résultat n’est garanti.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 10. Questions et fin ===================== -->
+  <section class="section" aria-labelledby="t10">
+    <div class="wrap wrap--etroit">
+      <div class="centre">
+        <p class="etiquette"><b>10</b> Questions</p>
+        <h2 id="t10">Tes questions.</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Je ne sais pas coder, c’est un problème&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p class="reponse">Non. Tu construis ton bot avec l’IA, en suivant les étapes.</p></details>
+        <details><summary>C’est vraiment gratuit&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p class="reponse">La formation est offerte. Tu paies juste le logiciel IA partenaire, et on te donne le détail au téléphone.</p></details>
+        <details><summary>Je vais gagner de l’argent&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p class="reponse">Personne ne peut te le promettre. Tu peux perdre l’argent que tu mises. Ce qu’on t’apprend, c’est à construire un bot qui suit des règles et des limites.</p></details>
+        <details><summary>C’est autorisé dans mon pays&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p class="reponse">Les marchés de prédiction ne sont pas autorisés partout, en France notamment. Vérifie les règles de ton pays avant d’y mettre le moindre euro.</p></details>
+        <details><summary>Comment je rejoins l’équipe&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p class="reponse">À la fin du programme, tu candidates depuis ton espace membre. <span data-nom>Chris</span> choisit les meilleurs profils.</p></details>
+        <details><summary>Qui va m’appeler&nbsp;?<span class="plus" aria-hidden="true"></span></summary><p class="reponse">Un membre de l’équipe de <span data-nom>Chris</span>, dans les 10&nbsp;minutes. Il répond à tes questions et t’ouvre ton accès.</p></details>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="carte fin">
+        <h2>Dans 7&nbsp;jours, ton <span class="surligne">bot</span> peut tourner.</h2>
+        <div class="action"><a class="bouton" href="#formulaire">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <nav aria-label="Pages légales">
+    <a href="legal.html#mentions" data-lien="mentions">Mentions légales</a><span aria-hidden="true">·</span>
+    <a href="legal.html#cgv" data-lien="cgv">CGV</a><span aria-hidden="true">·</span>
+    <a href="legal.html#confidentialite" data-lien="confidentialite">Confidentialité</a>
+  </nav>
+  <p class="risque">Le trading et les marchés de prédiction comportent un risque de perte en capital. Ne mise que ce que tu peux te permettre de perdre. Les marchés de prédiction ne sont pas autorisés dans tous les pays&nbsp;: vérifie les règles du tien. Rien sur ce site n’est un conseil en investissement. Aucun résultat n’est garanti.</p>
+  <p class="annee"><span data-nom>Chris</span> • 2026</p>
+</footer>
+
+<!-- Barre fixe mobile -->
+<div class="barre-mobile" id="barreMobile">
+  <a class="bouton" href="#formulaire" tabindex="-1">Je veux construire mon bot<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+</div>
+
+<script src="reglages.js"></script>
+<script>
+/* Indicatifs téléphoniques (repris des templates). Le numéro part au
+   format E.164 (06 12 34 56 78 + France -> +33612345678). */
+var PAYS = [
+  ['FR','France','33'],        ['BE','Belgique','32'],      ['CH','Suisse','41'],
+  ['LU','Luxembourg','352'],   ['MC','Monaco','377'],       ['CA','Canada','1'],
+  ['US','États-Unis','1'],     ['MA','Maroc','212'],        ['DZ','Algérie','213'],
+  ['TN','Tunisie','216'],      ['SN','Sénégal','221'],      ['CI','Côte d\'Ivoire','225'],
+  ['CM','Cameroun','237'],     ['CD','RD Congo','243'],     ['CG','Congo','242'],
+  ['GA','Gabon','241'],        ['ML','Mali','223'],         ['BF','Burkina Faso','226'],
+  ['NE','Niger','227'],        ['TG','Togo','228'],         ['BJ','Bénin','229'],
+  ['GN','Guinée','224'],       ['MG','Madagascar','261'],   ['MU','Maurice','230'],
+  ['RE','La Réunion','262'],   ['GP','Guadeloupe','590'],   ['MQ','Martinique','596'],
+  ['GF','Guyane','594'],       ['PF','Polynésie fr.','689'],['NC','Nouvelle-Calédonie','687'],
+  ['HT','Haïti','509'],        ['ES','Espagne','34'],       ['PT','Portugal','351'],
+  ['IT','Italie','39'],        ['DE','Allemagne','49'],     ['AT','Autriche','43'],
+  ['NL','Pays-Bas','31'],      ['GB','Royaume-Uni','44'],   ['IE','Irlande','353'],
+  ['DK','Danemark','45'],      ['SE','Suède','46'],         ['NO','Norvège','47'],
+  ['FI','Finlande','358'],     ['PL','Pologne','48'],       ['RO','Roumanie','40'],
+  ['GR','Grèce','30'],         ['TR','Turquie','90'],       ['IL','Israël','972'],
+  ['AE','Émirats arabes unis','971'], ['SA','Arabie saoudite','966'], ['QA','Qatar','974'],
+  ['EG','Égypte','20'],        ['ZA','Afrique du Sud','27'],['NG','Nigéria','234'],
+  ['AO','Angola','244'],       ['BW','Botswana','267'],     ['BI','Burundi','257'],
+  ['CV','Cap-Vert','238'],     ['KM','Comores','269'],      ['DJ','Djibouti','253'],
+  ['ER','Érythrée','291'],     ['SZ','Eswatini','268'],     ['ET','Éthiopie','251'],
+  ['GM','Gambie','220'],       ['GH','Ghana','233'],        ['GQ','Guinée équatoriale','240'],
+  ['GW','Guinée-Bissau','245'],['KE','Kenya','254'],        ['LS','Lesotho','266'],
+  ['LR','Liberia','231'],      ['LY','Libye','218'],        ['MW','Malawi','265'],
+  ['MR','Mauritanie','222'],   ['MZ','Mozambique','258'],   ['NA','Namibie','264'],
+  ['UG','Ouganda','256'],      ['CF','Centrafrique','236'], ['RW','Rwanda','250'],
+  ['ST','Sao Tomé-et-Principe','239'], ['SC','Seychelles','248'], ['SL','Sierra Leone','232'],
+  ['SO','Somalie','252'],      ['SD','Soudan','249'],       ['SS','Soudan du Sud','211'],
+  ['TZ','Tanzanie','255'],     ['TD','Tchad','235'],        ['ZM','Zambie','260'],
+  ['ZW','Zimbabwe','263'],
+  ['BR','Brésil','55'],        ['MX','Mexique','52'],       ['AU','Australie','61'],
+  ['TH','Thaïlande','66'],     ['SG','Singapour','65'],     ['ID','Indonésie','62'],
+  ['CN','Chine','86'],         ['JP','Japon','81'],         ['KR','Corée du Sud','82'],
+  ['IN','Inde','91'],          ['PK','Pakistan','92'],      ['BD','Bangladesh','880'],
+  ['LK','Sri Lanka','94'],     ['NP','Népal','977'],        ['VN','Viêt Nam','84'],
+  ['PH','Philippines','63'],   ['MY','Malaisie','60'],      ['KH','Cambodge','855'],
+  ['LA','Laos','856'],         ['MM','Myanmar','95'],       ['HK','Hong Kong','852'],
+  ['TW','Taïwan','886'],       ['MO','Macao','853'],        ['MN','Mongolie','976'],
+  ['BN','Brunei','673'],       ['TL','Timor oriental','670'],['MV','Maldives','960'],
+  ['BT','Bhoutan','975'],      ['AF','Afghanistan','93'],   ['IR','Iran','98'],
+  ['IQ','Irak','964'],         ['JO','Jordanie','962'],     ['LB','Liban','961'],
+  ['SY','Syrie','963'],        ['KW','Koweït','965'],       ['BH','Bahreïn','973'],
+  ['OM','Oman','968'],         ['YE','Yémen','967'],        ['PS','Palestine','970'],
+  ['KZ','Kazakhstan','7'],     ['UZ','Ouzbékistan','998'],  ['KG','Kirghizistan','996'],
+  ['TJ','Tadjikistan','992'],  ['TM','Turkménistan','993'], ['AZ','Azerbaïdjan','994'],
+  ['AM','Arménie','374'],      ['GE','Géorgie','995'],      ['CY','Chypre','357']
+];
+var ZERO_GARDE = ['225', '39'];
+function versE164(indicatif, brut){
+  var chiffres = String(brut).replace(/\D/g, '');
+  if (ZERO_GARDE.indexOf(String(indicatif)) === -1) chiffres = chiffres.replace(/^0+/, '');
+  return chiffres ? '+' + indicatif + chiffres : '';
+}
+
+function uuid(){
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c){
+    var r = Math.random() * 16 | 0;
+    return (c === 'x' ? r : (r & 3 | 8)).toString(16);
+  });
+}
+
+/* Enregistre le lead dans la table `leads` du projet (insertion seule). */
+function enregistrerLead(lead){
+  if (!SUPABASE_URL || !SUPABASE_ANON_KEY){
+    console.error('Supabase non configuré : renseigner SUPABASE_URL et SUPABASE_ANON_KEY dans reglages.js.');
+    return Promise.reject(new Error('config'));
+  }
+  var corps = {
+    id:            lead.id,
+    source:        SOURCE,
+    first_name:    lead.firstName,
+    last_name:     lead.lastName,
+    phone:         lead.phone,
+    email:         lead.email,
+    niveau:        lead.niveau,
+    pays:          lead.pays,
+    consent_appel: true,
+    majeur:        true,
+    page_url:      lead.pageUrl,
+    test:          lead.test
+  };
+  for (var k in lead.suivi) corps[k] = lead.suivi[k] || null;
+  return fetch(SUPABASE_URL + '/rest/v1/leads', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'apikey': SUPABASE_ANON_KEY,
+      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
+      'Prefer': 'return=minimal'
+    },
+    body: JSON.stringify(corps)
+  }).then(function(r){
+    if (r.ok) return;
+    return r.text().then(function(t){
+      console.error('Supabase a refusé le lead :', r.status, t);
+      throw new Error('supabase');
+    });
+  });
+}
+
+(function(){
+  /* ---------------- Pixel Meta (seulement s'il est renseigné) ---------------- */
+  if (PIXEL_META){
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_META); fbq('track', 'PageView');
+  }
+
+  /* ---------------- Nom, photo, liens légaux ---------------- */
+  document.querySelectorAll('[data-nom]').forEach(function(el){ el.textContent = CREATEUR.nom; });
+  document.querySelectorAll('[data-lien]').forEach(function(a){
+    var url = LIENS[a.getAttribute('data-lien')];
+    if (url) a.href = url;
+  });
+  if (CREATEUR.photo){
+    var ph = document.getElementById('photo');
+    ph.innerHTML = '';
+    var im = new Image(); im.src = CREATEUR.photo; im.alt = CREATEUR.nom; im.loading = 'lazy'; im.decoding = 'async';
+    ph.appendChild(im);
+  }
+
+  /* ---------------- Vidéo : rien n'est chargé avant le clic ---------------- */
+  var cadre = document.getElementById('video');
+  var lancer = document.getElementById('videoLancer');
+  var aVideo = VIDEO.youtube || VIDEO.vimeo || VIDEO.fichier;
+  if (VIDEO.affiche) lancer.style.backgroundImage = 'url("' + VIDEO.affiche + '")';
+  if (aVideo) document.getElementById('videoManque').remove();
+  else { lancer.disabled = true; lancer.setAttribute('aria-label', 'Vidéo bientôt disponible'); }
+  lancer.addEventListener('click', function(){
+    if (!aVideo) return;
+    var el;
+    if (VIDEO.youtube){
+      el = document.createElement('iframe');
+      el.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(VIDEO.youtube) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      el.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      el.title = 'Vidéo de présentation';
+    } else if (VIDEO.vimeo){
+      el = document.createElement('iframe');
+      el.src = 'https://player.vimeo.com/video/' + encodeURIComponent(VIDEO.vimeo) + '?autoplay=1&dnt=1&title=0&byline=0&portrait=0';
+      el.allow = 'autoplay; fullscreen; picture-in-picture';
+      el.title = 'Vidéo de présentation';
+    } else {
+      el = document.createElement('video');
+      el.src = VIDEO.fichier; el.controls = true; el.autoplay = true; el.playsInline = true;
+      if (VIDEO.affiche) el.poster = VIDEO.affiche;
+    }
+    cadre.innerHTML = '';
+    cadre.appendChild(el);
+    if (el.focus) el.focus();
+  });
+
+  /* ---------------- Suivi des sources ----------------
+     `?ref=nom` (ou `?src=nom`, ou le lien court `/nom` servi par
+     vercel.json) et les UTM, retenus 30 jours dans le navigateur.
+     `?test=1` marque le lead « test ». */
+  var CLES = ['ref', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  function suiviDeLAdresse(){
+    var q = new URLSearchParams(location.search), s = {}, trouve = false;
+    CLES.forEach(function(k){ var v = q.get(k); if (v){ s[k] = v.slice(0, 120); trouve = true; } });
+    if (!s.ref){
+      var alt = q.get('src');
+      var m = location.pathname.match(/^\/([A-Za-z0-9_-]{1,40})\/?$/);
+      if (alt) s.ref = alt.slice(0, 120);
+      else if (m && m[1] !== 'index') s.ref = m[1].toLowerCase();
+      if (s.ref) trouve = true;
+    }
+    return trouve ? s : null;
+  }
+  function suivi(){
+    var s = suiviDeLAdresse();
+    if (s){
+      try { localStorage.setItem('origine', JSON.stringify({ suivi: s, jusqua: Date.now() + 30*24*3600*1000 })); } catch(e){}
+      return s;
+    }
+    try {
+      var g = JSON.parse(localStorage.getItem('origine') || 'null');
+      if (g && g.jusqua > Date.now() && g.suivi) return g.suivi;
+    } catch(e){}
+    return {};
+  }
+  var SUIVI = suivi();
+  CLES.forEach(function(k){ document.getElementById('h_' + k).value = SUIVI[k] || ''; });
+  var TEST = new URLSearchParams(location.search).get('test') === '1';
+
+  /* ---------------- Barre fixe mobile ----------------
+     Visible une fois le bouton de l'ouverture dépassé, cachée quand le
+     formulaire est à l'écran. Calculée au défilement. */
+  var barre = document.getElementById('barreMobile');
+  var repere = document.getElementById('actionOuverture');
+  var blocForm = document.getElementById('formulaire');
+  var attente = false;
+  function maj(){
+    attente = false;
+    var h = window.innerHeight;
+    var passe = repere.getBoundingClientRect().bottom < 0;
+    var f = blocForm.getBoundingClientRect();
+    var formVisible = f.top < h && f.bottom > 0;
+    barre.classList.toggle('visible', passe && !formVisible);
+  }
+  window.addEventListener('scroll', function(){ if (!attente){ attente = true; requestAnimationFrame(maj); } }, { passive: true });
+  window.addEventListener('resize', maj);
+  maj();
+
+  /* ---------------- Formulaire ---------------- */
+  var form    = document.getElementById('form');
+  var sel     = document.getElementById('country');
+  var tel     = document.getElementById('phone');
+  var pays    = document.getElementById('pays');
+  var apercu  = document.getElementById('telApercu');
+  var erreur  = document.getElementById('erreur');
+  var bouton  = document.getElementById('envoyer');
+  var niveaux = document.getElementById('niveaux');
+  var libelleBouton = bouton.innerHTML;
+  var CHAMPS = ['firstName', 'lastName', 'phone', 'email', 'pays'];
+  var envoiEnCours = false;
+
+  // Indicatifs : France par défaut.
+  PAYS.forEach(function(p){
+    var o = document.createElement('option');
+    o.value = p[2];
+    o.textContent = p[0] + ' +' + p[2];
+    o.setAttribute('data-pays', p[1]);
+    sel.appendChild(o);
+  });
+  sel.value = '33';
+
+  // Pays : France en tête, puis l'ordre alphabétique, puis « Autre pays ».
+  var noms = PAYS.map(function(p){ return p[1]; })
+    .filter(function(n, i, t){ return n !== 'France' && t.indexOf(n) === i; })
+    .sort(function(a, b){ return a.localeCompare(b, 'fr'); });
+  ['France'].concat(noms, ['Autre pays']).forEach(function(n){
+    var o = document.createElement('option'); o.value = n; o.textContent = n; pays.appendChild(o);
+  });
+  var paysTouche = false;
+  pays.addEventListener('change', function(){ paysTouche = true; pays.classList.remove('invalide'); });
+
+  function e164(){ return versE164(sel.value, tel.value); }
+  function majApercu(){
+    var o = sel.options[sel.selectedIndex];
+    var n = e164();
+    apercu.textContent = (o ? o.getAttribute('data-pays') : '') + ' · ' + (n || 'ton numéro sans l’indicatif');
+  }
+  // Changer d'indicatif propose le pays correspondant, tant que le pays n'a pas été choisi à la main.
+  sel.addEventListener('change', function(){
+    majApercu();
+    var o = sel.options[sel.selectedIndex];
+    if (!paysTouche && o) pays.value = o.getAttribute('data-pays');
+  });
+  tel.addEventListener('input', majApercu);
+  majApercu();
+
+  function niveau(){
+    var c = form.querySelector('input[name="niveau"]:checked');
+    return c ? c.value : '';
+  }
+  function montrer(msg){ erreur.textContent = msg; erreur.hidden = false; }
+  ['firstName', 'lastName', 'phone', 'email'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', function(){ this.classList.remove('invalide'); });
+  });
+  niveaux.addEventListener('change', function(){ niveaux.classList.remove('invalide'); });
+  ['consentAppel', 'majeur'].forEach(function(id){
+    document.getElementById(id).addEventListener('change', function(){ this.closest('.coche').classList.remove('invalide'); });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (envoiEnCours) return;
+    erreur.hidden = true;
+
+    var ok = true, premier = null;
+    CHAMPS.forEach(function(id){
+      var el = document.getElementById(id);
+      var v = el.value.trim();
+      var bon = !!v;
+      if (id === 'email' && bon) bon = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      if (id === 'phone' && bon){ var d = e164().replace(/\D/g, ''); bon = d.length >= 8 && d.length <= 15; }
+      el.classList.toggle('invalide', !bon);
+      if (!bon){ ok = false; premier = premier || el; }
+    });
+    if (!ok){ montrer('Vérifie tes informations : tous les champs sont obligatoires, avec un email et un numéro valides.'); premier.focus(); return; }
+    if (!niveau()){ niveaux.classList.add('invalide'); montrer('Dis-nous ton niveau en trading.'); niveaux.querySelector('input').focus(); return; }
+    var appel = document.getElementById('consentAppel'), majeur = document.getElementById('majeur');
+    if (!appel.checked){ appel.closest('.coche').classList.add('invalide'); montrer('Coche la case pour qu’on puisse t’appeler.'); appel.focus(); return; }
+    if (!majeur.checked){ majeur.closest('.coche').classList.add('invalide'); montrer('La formation est réservée aux personnes de 18 ans ou plus.'); majeur.focus(); return; }
+
+    var s = {};
+    CLES.forEach(function(k){ s[k] = document.getElementById('h_' + k).value || ''; });
+    var q = new URLSearchParams();
+    CLES.forEach(function(k){ if (s[k]) q.set(k, s[k]); });
+    var lead = {
+      id:        uuid(),
+      firstName: document.getElementById('firstName').value.trim(),
+      lastName:  document.getElementById('lastName').value.trim(),
+      email:     document.getElementById('email').value.trim(),
+      phone:     e164(),
+      niveau:    niveau(),
+      pays:      pays.value,
+      // Le ref et les UTM retenus partent avec l'adresse, même si la visite actuelle n'en a plus.
+      pageUrl:   (location.origin + location.pathname + (q.toString() ? '?' + q.toString() : '')).slice(0, 300),
+      suivi:     s,
+      test:      TEST,
+      date:      new Date().toISOString()
+    };
+    var leurre = document.getElementById('company').value.trim();
+
+    // Bouton bloqué pendant l'envoi : pas de doublon.
+    envoiEnCours = true;
+    bouton.disabled = true;
+    bouton.setAttribute('aria-busy', 'true');
+    bouton.textContent = 'Envoi en cours…';
+
+    // Champ leurre rempli = robot : on simule un succès sans rien enregistrer.
+    (leurre ? Promise.resolve() : enregistrerLead(lead))
+      .then(function(){
+        if (leurre) return;
+        // Le CRM (plus tard) : jamais bloquant pour l'élève.
+        return Promise.resolve().then(function(){ return sendLeadToCrm(lead); }).catch(function(err){ console.error('sendLeadToCrm :', err); });
+      })
+      .then(function(){
+        if (!leurre && window.fbq) fbq('track', 'Lead', {}, { eventID: 'lead-' + lead.id });
+        // Laisse partir l'événement du pixel avant de changer de page.
+        setTimeout(function(){ location.href = 'merci.html'; }, PIXEL_META ? 400 : 0);
+      })
+      .catch(function(err){
+        montrer(err && err.message === 'config'
+          ? 'Le formulaire n’est pas encore relié à la base (configuration Supabase manquante).'
+          : 'L’envoi a échoué. Réessaie dans un instant.');
+        envoiEnCours = false;
+        bouton.disabled = false;
+        bouton.removeAttribute('aria-busy');
+        bouton.innerHTML = libelleBouton;
+      });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C’est bon, on t’appelle · Chris</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0F14">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="chris.css">
+<style>
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; display: flex; align-items: center; padding: 48px var(--gutter); }
+.merci { width: 100%; max-width: 680px; margin: 0 auto; padding: 40px 22px; text-align: center; }
+.merci .badge { margin-bottom: 22px; }
+.merci h1 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(36px, 8vw, 60px); line-height: 1.05; letter-spacing: -.04em; text-wrap: balance; }
+.merci .texte { max-width: 30em; margin: 20px auto 0; font-size: 17.5px; line-height: 1.6; color: var(--text-2); }
+.suite { list-style: none; margin: 32px auto 0; padding: 0; max-width: 460px; display: grid; gap: 8px; text-align: left; }
+.suite li { display: grid; grid-template-columns: 36px 1fr; gap: 14px; align-items: center; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); font-size: 15.5px; color: var(--text-2); }
+.suite .n { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 8px; border: 1px solid var(--border); font-family: var(--font-mono); font-size: 13px; color: var(--text-3); }
+.suite .fait { color: var(--text-3); }
+.suite .fait .n { background: var(--surface); color: var(--accent-text); }
+.suite .fait .n svg { width: 15px; height: 15px; }
+.suite .maintenant { border-color: var(--border-active); color: var(--text); font-weight: 500; }
+.suite .maintenant .n { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.retour { display: inline-block; margin-top: 28px; font-size: 14px; color: var(--text-2); }
+@media (min-width: 600px) { .merci { padding: 56px 48px; } }
+</style>
+</head>
+<body>
+<header class="barre">
+  <div class="barre__in">
+    <a class="marque" href="index.html"><span class="marque__puce" aria-hidden="true"></span><span data-nom>Chris</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="carte merci" role="status">
+    <span class="badge"><span class="badge__point" aria-hidden="true"></span>Demande reçue</span>
+    <h1>C’est bon, on t’<span class="surligne">appelle</span>.</h1>
+    <p class="texte" id="texte">Garde ton téléphone près de toi&nbsp;: quelqu’un de l’équipe de <span data-nom>Chris</span> t’appelle dans les 10&nbsp;minutes. Si le numéro est inconnu, réponds.</p>
+    <ol class="suite">
+      <li class="fait"><span class="n"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg></span>Tu remplis le formulaire.</li>
+      <li class="maintenant"><span class="n">2</span><span id="etape2">Quelqu’un de l’équipe t’appelle dans les 10&nbsp;minutes.</span></li>
+      <li><span class="n">3</span>Tu reçois ton accès et tu attaques le jour&nbsp;1.</li>
+    </ol>
+    <a class="retour" href="index.html">Revenir à la page</a>
+  </div>
+</main>
+
+<footer class="pied">
+  <nav aria-label="Pages légales">
+    <a href="legal.html#mentions">Mentions légales</a><span aria-hidden="true">·</span>
+    <a href="legal.html#cgv">CGV</a><span aria-hidden="true">·</span>
+    <a href="legal.html#confidentialite">Confidentialité</a>
+  </nav>
+  <p class="risque">Le trading et les marchés de prédiction comportent un risque de perte en capital. Ne mise que ce que tu peux te permettre de perdre. Les marchés de prédiction ne sont pas autorisés dans tous les pays&nbsp;: vérifie les règles du tien. Rien sur ce site n’est un conseil en investissement. Aucun résultat n’est garanti.</p>
+  <p class="annee"><span data-nom>Chris</span> • 2026</p>
+</footer>
+
+<script src="reglages.js"></script>
+<script>
+  document.querySelectorAll('[data-nom]').forEach(function(el){ el.textContent = CREATEUR.nom; });
+  /* En dehors des heures d'appel (HORAIRES dans reglages.js). */
+  var hors = messageHorsHoraires();
+  if (hors){
+    document.getElementById('texte').textContent = hors;
+    document.getElementById('etape2').textContent = hors;
+  }
+</script>
+</body>
+</html>
