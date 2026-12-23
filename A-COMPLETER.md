@@ -12,7 +12,6 @@
 - [ ] Projet Supabase de Chris (le même que le CRM et l'espace membre) → passer `~/CRM Chris/supabase/INSTALLATION.sql`, puis URL + clé anon dans reglages.js. Le lead part avec niveau (`situation`), pays et les deux accords, et tombe dans les Leads du jour. Essai sans fausser les chiffres : `?test=1` (le lead arrive avec ref = test).
 - [ ] Canal des notifications de nouveau lead (Slack, e-mail ou WhatsApp) — se fait côté Supabase
 - [ ] ID du pixel Meta → `PIXEL_META`
-- [ ] Horaires d'appel des setters → `HORAIRES`
 - [ ] CRM plus tard → `sendLeadToCrm` dans reglages.js
 
 ## Légal

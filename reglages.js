@@ -35,12 +35,6 @@ var PIXEL_META = '';
 /* Pages légales. */
 var LIENS = { mentions: 'legal.html#mentions', cgv: 'legal.html#cgv', confidentialite: 'legal.html#confidentialite' };
 
-/* Horaires d'appel des setters, heure de Paris. null = « dans les
-   10 minutes » à toute heure. jours : 0 = dimanche … 6 = samedi.
-   Ex. { jours: [1,2,3,4,5,6], debut: 9, fin: 21 }
-   [À FOURNIR : horaires d'appel] */
-var HORAIRES = null;
-
 /* Le CRM, plus tard. Appelée après l'enregistrement du lead dans la table
    `leads`, avec le lead complet. Vide pour l'instant : le jour où on branche
    un CRM, tout se passe ici, sans toucher au reste de la page.
@@ -49,22 +43,3 @@ function sendLeadToCrm(lead){
   return Promise.resolve();
 }
 
-/* Hors horaires : « On t'appelle dès … » (null si on est dans les horaires). */
-function messageHorsHoraires(){
-  if (!HORAIRES) return null;
-  var parties = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', weekday: 'short', hour: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
-  var JOURS = { 'dim.': 0, 'lun.': 1, 'mar.': 2, 'mer.': 3, 'jeu.': 4, 'ven.': 5, 'sam.': 6 };
-  var jour = 0, heure = 0;
-  parties.forEach(function(p){
-    if (p.type === 'weekday') jour = JOURS[p.value];
-    if (p.type === 'hour') heure = parseInt(p.value, 10);
-  });
-  if (HORAIRES.jours.indexOf(jour) !== -1 && heure >= HORAIRES.debut && heure < HORAIRES.fin) return null;
-  var NOMS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
-  if (HORAIRES.jours.indexOf(jour) !== -1 && heure < HORAIRES.debut) return 'On t’appelle dès ' + HORAIRES.debut + ' h.';
-  for (var i = 1; i <= 7; i++){
-    var j = (jour + i) % 7;
-    if (HORAIRES.jours.indexOf(j) !== -1) return 'On t’appelle dès ' + (i === 1 ? 'demain' : NOMS[j]) + ', ' + HORAIRES.debut + ' h.';
-  }
-  return null;
-}

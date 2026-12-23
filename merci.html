@@ -48,12 +48,6 @@
 <script>
   document.querySelectorAll('[data-nom]').forEach(function(el){ el.textContent = CREATEUR.nom; });
   document.querySelectorAll('[data-lien]').forEach(function(a){ var u = LIENS[a.getAttribute('data-lien')]; if (u) a.href = u; });
-  /* En dehors des heures d'appel (HORAIRES dans reglages.js). */
-  var hors = messageHorsHoraires();
-  if (hors){
-    document.getElementById('texte').textContent = hors;
-    document.getElementById('etape2').textContent = hors;
-  }
 </script>
 </body>
 </html>

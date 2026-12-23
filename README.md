@@ -7,9 +7,9 @@ puis ouvre l'espace membre. Pas de CRM pour l'instant : les leads vont dans la t
 ```
 index.html       la page (mise en page AVI/Omenya, haut façon Sirius, formulaire en ligne, barre fixe mobile)
 page.js          comportement : apparitions, vidéo au clic, suivi des sources, formulaire, envoi du lead
-merci.html       confirmation « C'est bon, on t'appelle. » (message hors horaires)
+merci.html       confirmation « C'est bon, on t'appelle. »
 legal.html       mentions, CGV, confidentialité, risques (trame à faire relire)
-reglages.js      tout ce qui reste à brancher (Supabase, pixel, vidéo, photo, horaires, CRM)
+reglages.js      tout ce qui reste à brancher (Supabase, pixel, vidéo, photo, CRM)
 chris.css        charte reprise d'AVI aux couleurs de Chris ; Geist / Inter / Geist Mono + Anton pour le grand titre
 version-1/       la première version du 27/11 (hors site)
 videos/          la VSL (vsl-chris-01.mp4, 1080p, 9 Mo) et son affiche
